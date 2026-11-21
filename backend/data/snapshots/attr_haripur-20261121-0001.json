@@ -1,0 +1,1 @@
+{"saved_at": 1795248144.3991363, "data": {"cause": "logging", "confidence": 0.475, "probabilities": {"undisturbed": 0.222, "logging": 0.475, "disease_drought": 0.021, "fire": 0.238, "other_natural": 0.045}, "model_note": "Trained on European DISFOR labels (Sentinel-2); apply with caution in KP.", "event_date": "2026-05-09"}}
